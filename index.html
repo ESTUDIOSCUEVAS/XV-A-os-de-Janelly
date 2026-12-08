@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Janely · Mis XV años</title>
+<meta name="description" content="Te invito a compartir conmigo este día tan especial. Janely · 22 de diciembre de 2026.">
+<meta name="theme-color" content="#eab0ac">
+<meta property="og:type" content="website"><meta property="og:title" content="Janely · Mis XV años"><meta property="og:description" content="22 de diciembre de 2026 · Abre tu invitación."><meta property="og:image" content="miniatura.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="miniatura.jpg"><meta name="robots" content="noindex,nofollow">
+<style>
+@font-face{font-family:Editorial;src:url('editorial-regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Editorial;src:url('editorial-italic.ttf') format('truetype');font-weight:400;font-style:italic;font-display:swap}
+:root{--rose:#eab0ac;--light:#f4cbc2;--pink:#edb6b2;--ink:#75292d;--deep:#68252a;--champagne:#a77b45;--paper:#f5d5cb;--g:clamp(20px,6.5vw,52px);--max:640px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:#e8b5b0}body{margin:0;color:var(--ink);font-family:Editorial,Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at center,#f4cec7 0%,#deaaa7 100%);font-weight:400;overflow-x:hidden}body.locked{overflow:hidden}
+[hidden]{display:none!important}button,input,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}button{color:inherit}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:4px}button:disabled{cursor:default}a{color:inherit}img{max-width:100%;display:block}p,h1,h2,h3{margin:0}main{width:100%;max-width:var(--max);margin:auto;position:relative;background:var(--rose);overflow:hidden}.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(min-width:680px){main{box-shadow:0 0 70px #86474b24}}
+.label{font-family:Editorial,Georgia,serif;font-size:clamp(12px,3vw,17px);letter-spacing:.19em;text-transform:uppercase;font-weight:400;line-height:1.4}
+.line{height:1px;background:linear-gradient(90deg,transparent,#b68b56 28%,#e4c98e 65%,transparent);width:82px;margin:20px auto}
+.gold-line{height:1px;background:linear-gradient(90deg,#a77b45,#e2be83);width:65px}
+.action{border:1px solid #b0804b;border-radius:999px;padding:12px 23px;background:transparent;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:46px;font-family:Editorial,Georgia,serif;font-size:clamp(12px,3vw,16px);letter-spacing:.11em;text-transform:uppercase;line-height:1.2;cursor:pointer;transition:background .2s,color .2s,border-color .2s;text-align:center}
+.action:hover,.action:active{background:#7c3034;color:#fff4ed;border-color:#7c3034}.action.strong{border-color:var(--ink);color:var(--ink);width:100%}.action.strong:hover,.action.strong:active{color:#fff4ed}
+/* Approved complete photographic envelope; the stage always fits in view. */
+.gate{position:fixed;inset:0;z-index:20;display:grid;place-items:center;width:100%;height:100vh;height:100svh;overflow:hidden;overscroll-behavior:none;background:radial-gradient(ellipse at 50% 45%,#edc0be 0%,#e3aaa9 100%);transition:opacity .55s ease}
+.gate-stage{width:min(100vw,56.28vh,560px);height:min(177.68vw,100vh,995.2px);width:min(100vw,56.28svh,560px);height:min(177.68vw,100svh,995.2px);aspect-ratio:941/1672;position:relative;isolation:isolate;margin:auto;line-height:0;overflow:visible}
+.gate-screen{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.open-envelope{position:absolute;left:5.8%;width:88.3%;top:38.5%;height:35.5%;z-index:6;border:0;background:transparent;cursor:pointer;padding:0;border-radius:2px}
+.open-envelope:active{background:#ffffff09}
+.gate-family{position:absolute;left:10%;width:80%;top:62.7%;height:auto;z-index:3;pointer-events:none}
+.gate-family img{width:100%;height:auto;display:block}
+.gate-demo{position:absolute;bottom:2%;left:0;right:0;text-align:center;color:#813b3f;font:11px/1.5 Arial,sans-serif;letter-spacing:.04em}
+.opening-mail{position:absolute;left:5.85%;top:38.52%;width:88.2%;height:35.4%;perspective:1100px;opacity:0;pointer-events:none;z-index:5;transition:opacity .13s ease;filter:drop-shadow(0 6px 6px #69353735)}
+.mail-back{position:absolute;inset:0;background:linear-gradient(155deg,#e5b6b4,#c89291);border:1px solid #edc7c3}
+.mail-interior{position:absolute;inset:1.5%;background:radial-gradient(ellipse at 50% 4%,#996869,#cf9e9b 72%)}
+/* Letter window: clips only below the envelope, never the V-shaped image opening. */
+.mail-window{position:absolute;inset:-100% 0 0;overflow:hidden;z-index:2;pointer-events:none}
+.mail-sheet{position:absolute;left:7%;top:52%;width:86%;height:60%;background:#f5d5c7;box-shadow:0 5px 13px #71424540;border:1px solid #f7e1d5;transform:translateY(0);transition:transform .78s cubic-bezier(.18,.8,.25,1) .63s;overflow:hidden}
+.mail-sheet img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.mail-pocket{position:absolute;inset:0;z-index:4;clip-path:polygon(0 6%,50% 54%,100% 6%,100% 100%,0 100%);background:linear-gradient(135deg,#f2c9c4,#e7b6b3 68%,#e0aeac);border:1px solid #f2d0cb}
+.mail-pocket:before{content:"";position:absolute;inset:0;background:url('papel.webp') repeat;opacity:.25;mix-blend-mode:multiply}
+.mail-pocket img{position:absolute;left:0;bottom:0;width:100%;height:40%;object-fit:fill;display:block}
+.mail-pocket:after{content:"";position:absolute;inset:5%;border-bottom:1px solid #f5d2cd;pointer-events:none}
+.mail-flap{position:absolute;left:0;top:0;width:100%;height:61%;transform-origin:50% 0%;backface-visibility:visible;clip-path:polygon(0 0,100% 0,98% 19%,59% 73%,60% 82%,57% 99%,43% 99%,40% 82%,41% 73%,2% 19%);z-index:7;filter:drop-shadow(0 3px 3px #74434b33);transition:transform .77s cubic-bezier(.45,.02,.15,1) .13s}
+.mail-flap img{width:100%;height:100%;object-fit:fill;display:block}
+.gate.opening .opening-mail{opacity:1}
+.gate.opening .mail-flap{transform:rotateX(180deg);z-index:1}
+.gate.opening .mail-sheet{transform:translateY(-54.833333%)}
+.gate.opening .open-envelope{pointer-events:none}
+.gate.opening .gate-family{opacity:0;transition:opacity .12s}
+.gate.leaving{opacity:0;pointer-events:none}
+/* Continuous art: exact approved hero and message, compact date detail. */
+.art{display:block;position:relative;isolation:isolate;line-height:0;overflow:hidden}
+.art img{width:100%;height:auto}
+.hero{background:#eab0ac}.hero:after{content:"";position:absolute;inset:auto 0 0;height:7%;background:linear-gradient(transparent,#eab0ac);pointer-events:none}
+.message{background:#eab0ac;margin-top:-1px}.message:after{content:"";position:absolute;inset:auto 0 0;height:8%;background:linear-gradient(transparent,#edb2ac);pointer-events:none}
+.transition-quote{position:relative;background:#edb2ac;margin-top:-1px;line-height:0;overflow:hidden}
+.transition-quote img{width:100%;height:auto;display:block}
+.transition-quote:before,.transition-quote:after{content:"";position:absolute;left:0;right:0;height:11%;pointer-events:none;z-index:2}
+.transition-quote:before{top:0;background:linear-gradient(#edb2ac,transparent)}
+.transition-quote:after{bottom:0;background:linear-gradient(transparent,#edb2ac)}
+.date-art{background:#edb2ac;margin-top:-1px}
+.date-art:before,.date-art:after{content:"";position:absolute;z-index:2;left:0;right:0;pointer-events:none}
+.date-art:before{top:0;height:24%;background:linear-gradient(#edb2ac,rgba(237,178,172,.5) 32%,transparent 100%)}
+.date-art:after{bottom:0;height:19%;background:linear-gradient(transparent,#edb6b2)}
+.countdown{background:linear-gradient(#edb6b2,#edb6b2);padding:0 var(--g) clamp(34px,8vw,52px);text-align:center;margin-top:-1px}
+.countdown .label{display:flex;align-items:center;justify-content:center;gap:17px;font-size:clamp(14px,4vw,22px);letter-spacing:.23em}
+.countdown .label:before,.countdown .label:after{content:"";height:1px;max-width:84px;flex:1;background:linear-gradient(90deg,#aa7d44,#d9ac74)}
+.count-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:15px -7px 0}
+.count-grid>div{position:relative;display:flex;align-items:center;flex-direction:column;min-width:0;padding:0 2px}
+.count-grid>div+div:before{content:"";position:absolute;width:1px;height:50%;top:19%;left:0;background:#b98b57}
+.count-grid strong{font:italic 400 clamp(37px,11vw,73px)/1.15 Editorial,Georgia,serif;font-variant-numeric:tabular-nums;letter-spacing:-.07em}
+.count-grid small{font-size:clamp(9px,2.6vw,13px);letter-spacing:.12em;text-transform:uppercase;margin-top:4px;white-space:nowrap}
+.countdown .line{margin:22px auto 0}
+/* Venue editorial: offset layouts, real-venue inspired art, no repetitive cards. */
+.itinerary{padding:clamp(26px,6vw,42px) var(--g) 30px;background:linear-gradient(#edb6b2,#f4cbc2 49%,#edb6b2)}
+.venue{display:grid;grid-template-columns: minmax(80px,.85fr) minmax(0,1.7fr);gap:clamp(15px,5vw,36px);align-items:center;text-align:left;position:relative}
+.venue .venue-art{width:100%;color:#853439;opacity:.95;overflow:visible;align-self:center}
+.venue-art svg{display:block;width:100%;height:auto;overflow:visible}
+.venue-art .draw{stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.venue-art .fill{fill:currentColor;opacity:.11}
+.venue-copy .label{font-size:clamp(12px,3.1vw,17px);letter-spacing:.14em;white-space:normal;margin-bottom:3px}
+.time{font:italic 400 clamp(35px,9.1vw,63px)/1.13 Editorial,Georgia,serif;white-space:nowrap;letter-spacing:-.04em;margin:5px 0 10px}
+.venue h2{font:400 clamp(20px,5.6vw,33px)/1.19 Editorial,Georgia,serif;letter-spacing:-.035em}
+.address{font:400 clamp(14px,3.6vw,18px)/1.55 Editorial,Georgia,serif;margin:8px 0 13px}
+.venue .action{font-size:clamp(11px,2.8vw,14px);padding:9px 13px;min-height:42px;letter-spacing:.095em}
+.venue-divider{height:1px;background:linear-gradient(90deg,transparent,#b98b57 28%,#b98b57 72%,transparent);margin:30px 0}
+.reception{grid-template-columns:minmax(0,1.7fr) minmax(80px,.85fr)}
+.reception .venue-copy{grid-column:1;grid-row:1}.reception .venue-art{grid-column:2;grid-row:1;max-width:165px;justify-self:end}
+/* Approved dress-code editorial artwork: preserve exact type and composition. */
+.etiquette-finished{background:#edb6b2;margin-top:-1px}
+.etiquette-finished:before,.etiquette-finished:after{content:"";position:absolute;left:0;right:0;z-index:2;pointer-events:none}
+.etiquette-finished:before{top:0;height:12%;background:linear-gradient(#edb6b2,transparent)}
+.etiquette-finished:after{bottom:0;height:5%;background:linear-gradient(transparent,#edb6b2)}
+/* End: the real session image followed by the invitation credential. */
+.final-photo{position:relative;background:#edb6b2;margin-top:-1px;overflow:hidden}
+.final-photo img{width:100%;height:auto;object-fit:cover;object-position:center 43%}
+.final-photo:before,.final-photo:after{content:"";position:absolute;left:0;right:0;pointer-events:none}
+.final-photo:before{top:0;height:1.5%;background:linear-gradient(#edb6b2,transparent)}
+.final-photo:after{bottom:0;height:4%;background:linear-gradient(transparent,#eab0ac)}
+.credential{background:radial-gradient(ellipse at 50% 20%,#f2c7c2,#eab0ac 55%,#e7aba8);text-align:center;position:relative;padding:38px var(--g) 35px;overflow:hidden;margin-top:-1px;isolation:isolate}
+.credential:before{content:"J";position:absolute;right:-6%;top:-10%;font:italic 400 clamp(230px,70vw,435px)/1 Editorial,Georgia,serif;color:#a84d5812;z-index:-1;pointer-events:none}
+.credential .label{font-size:clamp(13px,3.6vw,19px);letter-spacing:.22em}
+.credential .line{margin:15px auto 24px;width:31%}
+.credential-name{font:italic 400 clamp(52px,14vw,97px)/1.05 Editorial,Georgia,serif;letter-spacing:-.07em;font-weight:400;overflow-wrap:anywhere}
+.credential-name.family{font-size:clamp(35px,8.8vw,57px);letter-spacing:-.045em;line-height:1.1}
+.credential-sub{font-size:clamp(13px,3.8vw,20px);letter-spacing:.19em;text-transform:uppercase;font-style:italic;margin-top:10px}
+.passes{display:flex;align-items:baseline;justify-content:center;gap:13px;margin:18px 0 4px}
+.passes strong{font:italic 400 clamp(70px,20vw,115px)/1 Editorial,Georgia,serif;letter-spacing:-.05em}
+.passes span{font-size:clamp(18px,5.4vw,28px);letter-spacing:.19em;font-style:italic}
+.access{font:italic 400 clamp(17px,4.6vw,24px)/1.5 Editorial,Georgia,serif;max-width:540px;margin:0 auto 24px;text-wrap:pretty}
+.credential .strong{font-size:clamp(13px,3.5vw,18px);min-height:52px;letter-spacing:.12em}
+.credential .demo-note{font:12px Arial,sans-serif;line-height:1.5;margin:15px 0 0}
+.footer{background:#e7aba8;text-align:center;padding:11px 20px 29px;font:11px Editorial,Georgia,serif;letter-spacing:.22em;line-height:1.4}
+.footer .line{width:40px;margin:0 auto 14px}
+/* Music control: visible only after opening, never covers central artwork. */
+.music-toggle{position:fixed;z-index:15;right:max(14px,calc((100vw - min(100vw,var(--max)))/2 + 14px));bottom:max(14px,env(safe-area-inset-bottom));width:44px;height:44px;display:grid;place-items:center;color:#742d32;background:#f6d5cfed;border:1px solid #b68b56;border-radius:50%;box-shadow:0 3px 12px #733e4226;padding:0;cursor:pointer}
+.music-toggle svg{width:20px;height:20px;fill:currentColor;stroke:none}
+.music-toggle .pause-icon{display:none}.music-toggle[data-playing="true"] .pause-icon{display:block}.music-toggle[data-playing="true"] .play-icon{display:none}
+.music-toggle:active{background:#f5c4c0}
+ /* Preview confirmation: functional local modal; no data is sent until a backend is connected. */
+dialog{width:min(calc(100vw - 28px),460px);max-height:88svh;border:1px solid #b88769;border-radius:20px;background:#f6ded6;color:var(--deep);padding:24px;box-shadow:0 16px 70px #4e17283b;overflow:auto}
+dialog::backdrop{background:#4c222a68;backdrop-filter:blur(3px)}
+.dialog-header{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.dialog-header h2{font-size:clamp(25px,7vw,35px);line-height:1.12;font-style:italic;font-weight:400}
+.close-dialog{border:0;background:none;font:26px Arial,sans-serif;line-height:1;padding:3px 7px;cursor:pointer}
+#rsvpForm{display:grid;gap:15px;margin-top:18px;font-size:16px}
+.form-label{display:block;font:13px Arial,sans-serif;color:#744148;margin-bottom:7px}
+#rsvpForm input[type=text],#rsvpForm select{width:100%;min-height:46px;background:#fff7f1;border:1px solid #c79b91;border-radius:9px;color:#603238;padding:10px}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:9px}fieldset legend{font:13px Arial,sans-serif;margin-bottom:8px}.choice{display:flex;align-items:center;gap:10px;border:1px solid #cc9e96;border-radius:10px;padding:11px;cursor:pointer;background:#fff3ea}
+.choice input{accent-color:#8a4045;width:17px;height:17px}
+.notice{font:12px/1.5 Arial,sans-serif;color:#764b4d;background:#eac5bf;border-radius:9px;padding:11px}
+#rsvpForm .action{width:100%;background:#793337;color:#fff3e8;border-color:#793337;font-size:12px}
+#rsvpSuccess{text-align:center;padding:16px 0 8px}.success-title{font-size:26px;font-style:italic}.success-text{margin:15px 0;line-height:1.5;font-size:16px}
+.reveal-section{transition:opacity .6s ease,transform .6s ease}.enhanced .reveal-section:not(.seen){opacity:0;transform:translateY(13px)}
+.enhanced .venue-art .draw{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.25s ease}.enhanced .seen .venue-art .draw{stroke-dashoffset:0}
+@media(max-width:345px){.venue{gap:13px;grid-template-columns:78px minmax(0,1fr)}.reception{grid-template-columns:minmax(0,1fr) 78px}.venue-copy .label{font-size:11px}.time{font-size:32px}.address{font-size:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}.enhanced .reveal-section:not(.seen){opacity:1;transform:none}.enhanced .venue-art .draw{stroke-dashoffset:0}}
+</style>
+</head>
+<body class="locked" data-variant="generic">
+<div class="gate" id="gate" aria-label="Invitación de Janely">
+ <div class="gate-stage">
+  <img class="gate-screen" src="sobre-aprobado.webp" width="941" height="1672" alt="Janely, mis XV años. 22 de diciembre de 2026. Toca el sobre para abrir." fetchpriority="high">
+  <div class="gate-family" id="gateFamily" hidden><img src="familia-ejemplo.webp" width="760" height="148" alt=""><span class="sr" id="recipientLabel" hidden>Para</span><span class="sr" id="envelopeName"></span></div>
+  <button type="button" class="open-envelope" id="openEnvelope" aria-label="Abrir invitación de Janely"><span class="sr">Toca el sobre para abrir</span></button>
+  <div class="opening-mail" aria-hidden="true">
+   <div class="mail-back"></div><div class="mail-interior"></div>
+   <div class="mail-window"><div class="mail-sheet"><img src="portada.webp" alt=""><span class="sr" id="sheetName"></span></div></div>
+   <div class="mail-pocket"><img src="bolsillo-aprobado.webp" alt=""></div>
+   <div class="mail-flap"><img src="solapa-aprobada.webp" alt=""></div>
+  </div>
+  <p class="gate-demo" id="gateDemo" hidden>Demostración · datos ficticios</p>
+ </div>
+</div>
+<noscript><style>.gate{display:none}body.locked{overflow:auto}main[hidden]{display:block!important}</style></noscript>
+<main id="invitation" hidden>
+ <section class="art hero" aria-label="Janely · Mis XV años · 22 de diciembre de 2026"><img src="portada.webp" width="941" height="1672" alt="Janely, mis XV años. 22 de diciembre de 2026. Portada editorial rosa." fetchpriority="high"></section>
+ <section class="art message"><img src="mensaje.webp" width="941" height="1510" alt="Te invito a compartir conmigo este día tan especial. Fotografía de Janely." loading="lazy"></section>
+ <section class="transition-quote" aria-label="Hay fechas que se quedan para siempre"><img src="transicion-aprobada.webp" width="941" height="365" alt="Hay fechas que se quedan para siempre."></section>
+ <section class="art date-art"><img src="fecha.webp" width="941" height="950" alt="Martes 22 de diciembre de 2026. Detalle del vestido de Janely." loading="lazy"></section>
+ <section class="countdown" aria-label="Cuenta regresiva">
+  <div class="label" id="countLabel">Faltan</div>
+  <div class="count-grid" role="timer" aria-live="off">
+   <div><strong id="days">—</strong><small>Días</small></div>
+   <div><strong id="hours">—</strong><small>Horas</small></div>
+   <div><strong id="minutes">—</strong><small>Minutos</small></div>
+   <div><strong id="seconds">—</strong><small>Segundos</small></div>
+  </div><div class="line"></div>
+ </section>
+ <section class="itinerary" aria-label="Ceremonia y recepción">
+  <div class="venue reveal-section">
+   <div class="venue-art" aria-hidden="true">
+    <svg viewBox="0 0 170 195" xmlns="http://www.w3.org/2000/svg">
+      <path class="fill" d="M10 156h148v24H10z M24 135 58 50 94 135z M75 135 116 45 151 135z"/>
+      <g class="draw" pathLength="1">
+       <path pathLength="1" d="M6 180H165M12 179v-28l19-5v-10l26-3M157 179v-32h-12M24 136 57 49 93 136M29 128 57 62 83 128M76 136l40-91 34 91M84 130l32-70 26 70"/>
+       <path pathLength="1" d="M59 133V73M64 133V82M115 132V73M120 132V82M44 93l19 5M100 94l20 5M86 109V67l14-38 15 39M100 29V9M93 16h14M25 137v12m32-12v14m36-17h52v46H93z"/>
+       <path pathLength="1" d="M105 179v-8a14 14 0 0 1 28 0v8m-32-28h38M44 150v30m12-30v30M14 158h30m-22 7h7m-7 6h7"/>
+       <path pathLength="1" d="M31 144 94 137M73 70l20 7m-24-5 11 20m37-18 25 9 3 51"/>
+      </g>
+    </svg>
+   </div>
+   <div class="venue-copy"><p class="label">Ceremonia religiosa</p><p class="time">6:30 p. m.</p><h2>Santuario Nuestra Señora de Guadalupe</h2><p class="address">Luis Echeverría Álvarez y Niños Héroes.</p><a class="action" href="https://maps.app.goo.gl/AcDiXLpG9PoE2vWX7" target="_blank" rel="noopener noreferrer">Ver ubicación</a></div>
+  </div>
+  <div class="venue-divider"></div>
+  <div class="venue reception reveal-section">
+   <div class="venue-copy"><p class="label">Recepción</p><p class="time">8:30 p. m.</p><h2>Soles de Mayo</h2><p class="address">Fernando Montes de Oca, Prol. Benito Juárez y Blvd. Agustín Olachea.</p><a class="action" href="https://maps.app.goo.gl/QxCBquXa4mpFWUZ66" target="_blank" rel="noopener noreferrer">Ver ubicación</a></div>
+   <div class="venue-art" aria-hidden="true"><svg viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+    <circle class="fill" cx="90" cy="90" r="35"/><circle class="draw" pathLength="1" cx="90" cy="90" r="35"/>
+    <g class="draw">
+     <path id="sunRay" pathLength="1" d="M82 49C76 29 91 17 96 5C98 22 111 28 103 49"/>
+     <use href="#sunRay" transform="rotate(45 90 90)"/><use href="#sunRay" transform="rotate(90 90 90)"/><use href="#sunRay" transform="rotate(135 90 90)"/><use href="#sunRay" transform="rotate(180 90 90)"/><use href="#sunRay" transform="rotate(225 90 90)"/><use href="#sunRay" transform="rotate(270 90 90)"/><use href="#sunRay" transform="rotate(315 90 90)"/>
+    </g><circle class="draw" pathLength="1" cx="90" cy="90" r="30" opacity=".4"/>
+   </svg></div>
+  </div>
+ </section>
+ <section class="art etiquette-finished" aria-label="Indicaciones del evento"><img src="avisos-aprobados.webp" width="1122" height="1402" alt="Recuerda: el color rosa está reservado para Janely. Obsequios en efectivo. Bebidas: trae tu bebida de preferencia." loading="lazy"></section>
+ <section class="final-photo" aria-label="Nos vemos este 22 de diciembre"><img src="cierre-editorial.webp" width="1086" height="1448" alt="Nos vemos este 22 de diciembre. Cierre editorial de Janely." loading="lazy"></section>
+ <section class="credential" aria-label="Tu invitación">
+  <p class="label" id="credentialLabel">Invitación</p><div class="line"></div>
+  <h2 class="credential-name" id="guestName">Janely</h2>
+  <p class="credential-sub" id="guestSubtitle">Mis XV años</p>
+  <div class="passes" id="passBox" hidden><strong id="passCount">4</strong><span id="passWord">Pases</span></div>
+  <div class="line"></div>
+  <p class="access">Invitación intransferible. Acceso exclusivo para quienes fueron invitados directamente por Janely o su familia.</p>
+  <button class="action strong" type="button" id="rsvpButton">Confirmar asistencia</button>
+  <p class="demo-note" id="confirmedNote" hidden></p>
+ </section>
+ <footer class="footer"><div class="line"></div>EVENTOS DIGITALES MX</footer>
+</main>
+<audio id="backgroundMusic" src="musica.mp3" preload="none" loop></audio>
+<button id="musicToggle" class="music-toggle" type="button" hidden aria-label="Reproducir música" aria-pressed="false" data-playing="false" title="Reproducir música">
+ <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+ <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+</button>
+<dialog id="rsvpDialog" aria-labelledby="rsvpTitle">
+ <div class="dialog-header"><h2 id="rsvpTitle">Confirmación de asistencia</h2><button class="close-dialog" id="closeDialog" type="button" aria-label="Cerrar">×</button></div>
+ <form id="rsvpForm">
+  <div><label for="rsvpName" class="form-label">Nombre del invitado o familia</label><input id="rsvpName" type="text" autocomplete="name" maxlength="100" required placeholder="Escribe tu nombre"></div>
+  <fieldset><legend>¿Podrás acompañar a Janely?</legend><label class="choice"><input type="radio" name="asistencia" value="si" required checked> Sí, asistiré</label><label class="choice"><input type="radio" name="asistencia" value="no" required> No podré asistir</label></fieldset>
+  <div id="guestNumberWrap" hidden><label for="guestNumber" class="form-label">Número de asistentes</label><select id="guestNumber"></select></div>
+  <p class="notice">Esta es una vista de prueba. La respuesta no se enviará a Janely ni a su familia hasta conectar el sistema de confirmaciones.</p>
+  <button class="action" type="submit">Guardar respuesta de prueba</button>
+ </form>
+ <div id="rsvpSuccess" hidden aria-live="polite"><p class="success-title" id="successTitle">¡Gracias!</p><p class="success-text" id="successText">Tu respuesta de prueba quedó registrada en esta vista. No se ha enviado.</p><button type="button" class="action" id="doneDialog">Cerrar</button></div>
+</dialog>
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const params = new URLSearchParams(location.search);
+  // Only sample data for layout review. Never treat client-side demo data as admission authorization.
+  const sample = Object.freeze({name:"Familia Hernández",passes:4});
+  const demo = document.body.dataset.variant === "family" || params.get("demo") === "familia";
+  const guest = demo ? sample : null;
+  if (guest) {
+    $("gateFamily").hidden = false;
+    $("recipientLabel").hidden = false;
+    $("envelopeName").textContent = guest.name;
+    $("sheetName").textContent = guest.name;
+    $("openEnvelope").setAttribute("aria-label","Abrir invitación para "+guest.name);
+    $("gateDemo").hidden = false;
+    $("credentialLabel").textContent = "Tu invitación";
+    $("guestName").textContent = guest.name;
+    $("guestName").classList.add("family");
+    $("guestSubtitle").hidden = true;
+    $("passBox").hidden = false;
+    $("passCount").textContent = guest.passes;
+    $("passWord").textContent = guest.passes === 1 ? "Pase" : "Pases";
+  }
+  const openButton = $("openEnvelope");
+  const gate = $("gate");
+  let opening = false;
+  const music=$("backgroundMusic"),musicToggle=$("musicToggle");
+  try{music.volume=.6;}catch(_){}
+  function syncMusic(){
+    const playing=!music.paused&&!music.ended;
+    musicToggle.dataset.playing=String(playing);
+    musicToggle.setAttribute("aria-pressed",String(playing));
+    musicToggle.setAttribute("aria-label",playing?"Pausar música":"Reproducir música");
+    musicToggle.title=playing?"Pausar música":"Reproducir música";
+  }
+  function playMusic(){
+    try{const p=music.play();if(p&&typeof p.catch==="function")p.catch(syncMusic);}catch(_){syncMusic();}
+  }
+  music.addEventListener("play",syncMusic);music.addEventListener("pause",syncMusic);music.addEventListener("ended",syncMusic);
+  musicToggle.addEventListener("click",()=>{if(music.paused||music.ended)playMusic();else music.pause();});
+  syncMusic();
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function revealPage(){
+    $("invitation").hidden = false;
+    musicToggle.hidden=false;
+    document.body.classList.remove("locked");
+    window.scrollTo(0,0);
+    gate.classList.add("leaving");
+    if (reduced) gate.hidden = true;
+    else setTimeout(() => {gate.hidden = true;}, 570);
+    startReveals();
+  }
+  openButton.addEventListener("click",() => {
+    if (opening) return;
+    opening = true; openButton.disabled = true;
+    playMusic(); // Starts on the direct envelope tap, rather than autoplay on load.
+    if (reduced) {revealPage(); return;}
+    gate.classList.add("opening");
+    setTimeout(revealPage, 1460);
+  });
+  function startReveals(){
+    if (reduced || !("IntersectionObserver" in window)) return;
+    document.documentElement.classList.add("enhanced");
+    const observer = new IntersectionObserver(entries => entries.forEach(e => {
+      if(e.isIntersecting){e.target.classList.add("seen");observer.unobserve(e.target);}
+    }),{threshold:.12});
+    document.querySelectorAll(".reveal-section").forEach(e=>observer.observe(e));
+  }
+  // The ceremony begins at 18:30 local time in Baja California Sur (UTC−07 in December).
+  const target = Date.parse("2026-12-22T18:30:00-07:00");
+  function tick(now=Date.now()){
+    const remaining = Math.max(0,Math.floor((target-now)/1000));
+    const values = {days:Math.floor(remaining/86400),hours:Math.floor(remaining/3600)%24,minutes:Math.floor(remaining/60)%60,seconds:remaining%60};
+    Object.entries(values).forEach(([id,n])=>$(id).textContent=String(n).padStart(2,"0"));
+    if(remaining===0)$("countLabel").textContent="¡Llegó el día!";
+  }
+  tick();setInterval(tick,1000);
+  const dialog=$("rsvpDialog"),form=$("rsvpForm"),name=$("rsvpName"),number=$("guestNumber"),numberWrap=$("guestNumberWrap");
+  let answer=null;
+  function renderAttendance(){
+    const attending=form.elements.asistencia.value==="si";
+    numberWrap.hidden=!guest||!attending;
+    number.required=!!guest&&attending;
+    number.disabled=numberWrap.hidden;
+  }
+  if(guest){
+    name.value=guest.name;name.readOnly=true;
+    for(let i=1;i<=guest.passes;i++){let option=document.createElement("option");option.value=String(i);option.textContent=String(i);number.append(option);}
+    number.value=String(guest.passes);
+  }
+  form.addEventListener("change",renderAttendance);renderAttendance();
+  $("rsvpButton").addEventListener("click",()=>{
+    form.hidden=false;$("rsvpSuccess").hidden=true;
+    if(answer){name.value=answer.name;form.elements.asistencia.value=answer.attendance;if(guest&&answer.count)number.value=String(answer.count);renderAttendance();}
+    if(typeof dialog.showModal==="function")dialog.showModal();else dialog.setAttribute("open","");
+  });
+  function close(){if(typeof dialog.close==="function")dialog.close();else dialog.removeAttribute("open");}
+  $("closeDialog").addEventListener("click",close);$("doneDialog").addEventListener("click",close);
+  form.addEventListener("submit",e=>{
+    e.preventDefault();
+    const guestName=(guest?guest.name:name.value.trim());
+    if(!guestName){name.focus();return;}
+    const attendance=form.elements.asistencia.value;
+    const count=guest&&attendance==="si"?Number(number.value):null;
+    if(guest&&attendance==="si"&&(!Number.isInteger(count)||count<1||count>guest.passes))return;
+    answer={name:guestName,attendance,count};
+    const confirmed=attendance==="si";
+    $("successTitle").textContent=confirmed?"¡Gracias!":"Gracias por avisarnos";
+    $("successText").textContent="Respuesta guardada solo en esta vista de prueba. No se ha enviado ninguna confirmación.";
+    $("confirmedNote").textContent=confirmed?"Prueba: asistencia confirmada"+(count?" · "+count+" asistente"+(count===1?"":"s"):"")+".":"Prueba: no podrás asistir.";
+    $("confirmedNote").hidden=false;
+    $("rsvpButton").textContent="Cambiar respuesta de prueba";
+    form.hidden=true;$("rsvpSuccess").hidden=false;
+  });
+})();
+</script>
+</body>
+</html>

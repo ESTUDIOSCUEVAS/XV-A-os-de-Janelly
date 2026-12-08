@@ -1,0 +1,13 @@
+JANELY · MIS XV AÑOS
+Vista de desarrollo para Eventos Digitales MX
+
+1. index.html abre la versión genérica sin base de datos. El sobre se abre al tocarlo.
+2. Para ver la personalización de ejemplo, añade ?demo=familia a la URL. Se muestra Familia Hernández con 4 pases ficticios.
+3. La cuenta regresiva usa el 22/12/2026, 18:30, hora local de Baja California Sur (UTC−07).
+4. Los enlaces de ubicación son los proporcionados por el cliente.
+5. El formulario de confirmación funciona solo como DEMOSTRACIÓN local en memoria; no envía, almacena ni valida confirmaciones en un servidor. El nombre y el número de pases reales deberán proceder del futuro backend. No habilites los datos de ejemplo como credenciales de producción.
+6. Para WhatsApp, al publicar en el dominio definitivo, sustituye en index.html los dos valores content="miniatura.jpg" por la URL HTTPS absoluta de miniatura.jpg y añade og:url con la URL real de la invitación. La imagen horizontal mide 1200×630 px.
+7. Todos los archivos del sitio están directamente en la raíz.
+8. Las fotos y artes de diseño corresponden al material proporcionado y a las referencias visuales aprobadas. El mensaje utiliza una fotografía original.
+
+9. La canción adjuntada se reproduce al tocar el sobre, con botón de pausa/reproducción. Si el navegador restringe el audio, el invitado puede activarlo con ese botón.
