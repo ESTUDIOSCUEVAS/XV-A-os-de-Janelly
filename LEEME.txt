@@ -12,3 +12,7 @@ La versión conserva las imágenes, miniatura de WhatsApp, fuentes, canción y a
 No incluye la lista privada de invitados ni claves secretas.
 
 Confirmación por WhatsApp: tras guardar la respuesta real en Supabase se abre un mensaje preparado al +52 613 111 6179. La persona debe pulsar Enviar en WhatsApp; no se usa una API de envío automático. La demostración no abre WhatsApp.
+
+Los nombres opcionales de integrantes aparecen en la invitación cuando existen. La confirmación es por cantidad total de pases, sin atribuir asistencia a personas concretas.
+
+Ajustes finales aprobados: ceremonia religiosa a las 6:00 p. m.; cuenta regresiva actualizada a esa hora; pensamiento editorial y obsequios actualizados, sin texto de Eventos Digitales MX al pie de la invitación.

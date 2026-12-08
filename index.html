@@ -76,7 +76,7 @@
 .art{display:block;position:relative;isolation:isolate;line-height:0;overflow:hidden}
 .art img{width:100%;height:auto}
 .hero{background:#eab0ac}.hero:after{content:"";position:absolute;inset:auto 0 0;height:7%;background:linear-gradient(transparent,#eab0ac);pointer-events:none}
-.message{background:#eab0ac;margin-top:-1px}.message:after{content:"";position:absolute;inset:auto 0 0;height:8%;background:linear-gradient(transparent,#edb2ac);pointer-events:none}
+.message{background:#eab0ac;margin-top:-1px}.message:after{content:"";position:absolute;inset:auto 0 0;height:2.2%;background:linear-gradient(transparent,#edb2ac);pointer-events:none}
 .transition-quote{position:relative;background:#edb2ac;margin-top:-1px;line-height:0;overflow:hidden}
 .transition-quote img{width:100%;height:auto;display:block}
 .transition-quote:before,.transition-quote:after{content:"";position:absolute;left:0;right:0;height:11%;pointer-events:none;z-index:2}
@@ -114,7 +114,7 @@
 .etiquette-finished{background:#edb6b2;margin-top:-1px}
 .etiquette-finished:before,.etiquette-finished:after{content:"";position:absolute;left:0;right:0;z-index:2;pointer-events:none}
 .etiquette-finished:before{top:0;height:12%;background:linear-gradient(#edb6b2,transparent)}
-.etiquette-finished:after{bottom:0;height:5%;background:linear-gradient(transparent,#edb6b2)}
+.etiquette-finished:after{bottom:0;height:3%;background:linear-gradient(transparent,#edb6b2)}
 /* End: the real session image followed by the invitation credential. */
 .final-photo{position:relative;background:#edb6b2;margin-top:-1px;overflow:hidden}
 .final-photo img{width:100%;height:auto;object-fit:cover;object-position:center 43%}
@@ -159,6 +159,7 @@ fieldset{border:0;margin:0;padding:0;display:grid;gap:9px}fieldset legend{font:1
 .enhanced .venue-art .draw{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.25s ease}.enhanced .seen .venue-art .draw{stroke-dashoffset:0}
 @media(max-width:345px){.venue{gap:13px;grid-template-columns:78px minmax(0,1fr)}.reception{grid-template-columns:minmax(0,1fr) 78px}.venue-copy .label{font-size:11px}.time{font-size:32px}.address{font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}.enhanced .reveal-section:not(.seen){opacity:1;transform:none}.enhanced .venue-art .draw{stroke-dashoffset:0}}
+  .guest-members{margin:18px auto 8px;max-width:90%;padding:16px 0 4px;border-top:1px solid #b68b5666}.guest-members .label{font-size:clamp(11px,3vw,15px);letter-spacing:.18em}.guest-members ul{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px;font:italic 400 clamp(17px,4.8vw,23px)/1.25 Editorial,Georgia,serif;overflow-wrap:anywhere}
 </style>
 </head>
 <body class="locked" data-variant="generic">
@@ -180,7 +181,7 @@ fieldset{border:0;margin:0;padding:0;display:grid;gap:9px}fieldset legend{font:1
 <noscript><style>.gate{display:none}body.locked{overflow:auto}main[hidden]{display:block!important}</style></noscript>
 <main id="invitation" hidden>
  <section class="art hero" aria-label="Janely · Mis XV años · 22 de diciembre de 2026"><img src="portada.webp" width="941" height="1672" alt="Janely, mis XV años. 22 de diciembre de 2026. Portada editorial rosa." fetchpriority="high"></section>
- <section class="art message"><img src="mensaje.webp" width="941" height="1510" alt="Te invito a compartir conmigo este día tan especial. Fotografía de Janely." loading="lazy"></section>
+ <section class="art message"><img src="pensamiento-editorial.webp" width="990" height="1589" alt="Hay historias y personas que no voy a olvidar y recuerdos como este que siempre voy a guardar. Porque son parte de mi vida y es mi deseo que compartan conmigo este día tan especial. Retrato de Janely." loading="lazy"></section>
  <section class="transition-quote" aria-label="Hay fechas que se quedan para siempre"><img src="transicion-aprobada.webp" width="941" height="365" alt="Hay fechas que se quedan para siempre."></section>
  <section class="art date-art"><img src="fecha.webp" width="941" height="950" alt="Martes 22 de diciembre de 2026. Detalle del vestido de Janely." loading="lazy"></section>
  <section class="countdown" aria-label="Cuenta regresiva">
@@ -205,7 +206,7 @@ fieldset{border:0;margin:0;padding:0;display:grid;gap:9px}fieldset legend{font:1
       </g>
     </svg>
    </div>
-   <div class="venue-copy"><p class="label">Ceremonia religiosa</p><p class="time">6:30 p. m.</p><h2>Santuario Nuestra Señora de Guadalupe</h2><p class="address">Luis Echeverría Álvarez y Niños Héroes.</p><a class="action" href="https://maps.app.goo.gl/AcDiXLpG9PoE2vWX7" target="_blank" rel="noopener noreferrer">Ver ubicación</a></div>
+   <div class="venue-copy"><p class="label">Ceremonia religiosa</p><p class="time">6:00 p. m.</p><h2>Santuario Nuestra Señora de Guadalupe</h2><p class="address">Luis Echeverría Álvarez y Niños Héroes.</p><a class="action" href="https://maps.app.goo.gl/AcDiXLpG9PoE2vWX7" target="_blank" rel="noopener noreferrer">Ver ubicación</a></div>
   </div>
   <div class="venue-divider"></div>
   <div class="venue reception reveal-section">
@@ -219,19 +220,20 @@ fieldset{border:0;margin:0;padding:0;display:grid;gap:9px}fieldset legend{font:1
    </svg></div>
   </div>
  </section>
- <section class="art etiquette-finished" aria-label="Indicaciones del evento"><img src="avisos-aprobados.webp" width="1122" height="1402" alt="Recuerda: el color rosa está reservado para Janely. Obsequios en efectivo. Bebidas: trae tu bebida de preferencia." loading="lazy"></section>
+ <section class="art etiquette-finished" aria-label="Indicaciones del evento"><img src="detalles-editoriales-v2.webp" width="1086" height="1448" alt="Recuerda: el color rosa está reservado para Janely. Obsequios: El mejor regalo es tu presencia. Si deseas hacerme un obsequio, agradeceré que sea en efectivo. Bebidas: trae tu bebida de preferencia." loading="lazy"></section>
  <section class="final-photo" aria-label="Nos vemos este 22 de diciembre"><img src="cierre-editorial.webp" width="1086" height="1448" alt="Nos vemos este 22 de diciembre. Cierre editorial de Janely." loading="lazy"></section>
  <section class="credential" aria-label="Tu invitación">
   <p class="label" id="credentialLabel">Invitación</p><div class="line"></div>
   <h2 class="credential-name" id="guestName">Janely</h2>
   <p class="credential-sub" id="guestSubtitle">Mis XV años</p>
   <div class="passes" id="passBox" hidden><strong id="passCount">4</strong><span id="passWord">Pases</span></div>
+  <div id="guestMembers" class="guest-members" hidden><p class="label">Invitados</p><ul id="guestMembersList"></ul></div>
   <div class="line"></div>
   <p class="access">Invitación intransferible. Acceso exclusivo para quienes fueron invitados directamente por Janely o su familia.</p>
   <button class="action strong" type="button" id="rsvpButton">Confirmar asistencia</button>
   <p class="demo-note" id="confirmedNote" hidden></p>
  </section>
- <footer class="footer"><div class="line"></div>EVENTOS DIGITALES MX</footer>
+ 
 </main>
 <audio id="backgroundMusic" src="musica.mp3" preload="none" loop></audio>
 <button id="musicToggle" class="music-toggle" type="button" hidden aria-label="Reproducir música" aria-pressed="false" data-playing="false" title="Reproducir música">
@@ -277,7 +279,7 @@ fieldset{border:0;margin:0;padding:0;display:grid;gap:9px}fieldset legend{font:1
   function showGuest(data){
     const passes=Number(data.pases_asignados);
     if(typeof data.nombre_invitacion!=="string"||!data.nombre_invitacion.trim()||!Number.isInteger(passes)||passes<1||passes>1000)throw new Error("Invitación inválida.");
-    guest={name:data.nombre_invitacion,passes};
+    guest={name:data.nombre_invitacion,passes,members:Array.isArray(data.integrantes)?data.integrantes.filter(g=>typeof g.nombre==="string"&&g.nombre.trim()).map(g=>g.nombre):[]};
     $("gateFamily").hidden=false;
     $("gateFamily").classList.toggle("long",guest.name.length>28);
     $("envelopeName").textContent=guest.name;
@@ -291,6 +293,11 @@ fieldset{border:0;margin:0;padding:0;display:grid;gap:9px}fieldset legend{font:1
     $("passBox").hidden=false;
     $("passCount").textContent=guest.passes;
     $("passWord").textContent=guest.passes===1?"Pase":"Pases";
+    $("guestMembers").hidden=guest.members.length===0;
+    $("guestMembersList").replaceChildren();
+    for(const member of guest.members){
+      const li=document.createElement("li");li.textContent=member;$("guestMembersList").append(li);
+    }
     name.value=guest.name;name.readOnly=true;
     number.replaceChildren();
     for(let i=1;i<=guest.passes;i++){
@@ -364,8 +371,8 @@ fieldset{border:0;margin:0;padding:0;display:grid;gap:9px}fieldset legend{font:1
     }),{threshold:.12});
     document.querySelectorAll(".reveal-section").forEach(e=>observer.observe(e));
   }
-  // The ceremony begins at 18:30 local time in Baja California Sur (UTC−07 in December).
-  const target = Date.parse("2026-12-22T18:30:00-07:00");
+  // The ceremony begins at 18:00 local time in Baja California Sur (UTC−07 in December).
+  const target = Date.parse("2026-12-22T18:00:00-07:00");
   function tick(now=Date.now()){
     const remaining = Math.max(0,Math.floor((target-now)/1000));
     const values = {days:Math.floor(remaining/86400),hours:Math.floor(remaining/3600)%24,minutes:Math.floor(remaining/60)%60,seconds:remaining%60};
