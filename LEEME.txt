@@ -1,13 +1,14 @@
-JANELY · MIS XV AÑOS
-Vista de desarrollo para Eventos Digitales MX
+JANELY · MIS XV AÑOS · EVENTOS DIGITALES MX
+Invitación vinculada al evento XV-JANELY en Supabase.
 
-1. index.html abre la versión genérica sin base de datos. El sobre se abre al tocarlo.
-2. Para ver la personalización de ejemplo, añade ?demo=familia a la URL. Se muestra Familia Hernández con 4 pases ficticios.
-3. La cuenta regresiva usa el 22/12/2026, 18:30, hora local de Baja California Sur (UTC−07).
-4. Los enlaces de ubicación son los proporcionados por el cliente.
-5. El formulario de confirmación funciona solo como DEMOSTRACIÓN local en memoria; no envía, almacena ni valida confirmaciones en un servidor. El nombre y el número de pases reales deberán proceder del futuro backend. No habilites los datos de ejemplo como credenciales de producción.
-6. Miniatura de WhatsApp configurada para https://xv-de-janelly.pages.dev/ con URL absoluta https://xv-de-janelly.pages.dev/miniatura-janely-v2.jpg. Tras actualizar la publicación, prueba compartir https://xv-de-janelly.pages.dev/?v=2 si la vista previa anterior sigue en caché.
-7. Todos los archivos del sitio están directamente en la raíz.
-8. Las fotos y artes de diseño corresponden al material proporcionado y a las referencias visuales aprobadas. El mensaje utiliza una fotografía original.
+1. Ejecutar primero el archivo Janely-Conexion-Supabase.sql (entregado por separado) en el proyecto existente. No publicar el SQL en GitHub.
+2. Subir todos los archivos de este ZIP A LA RAÍZ del repositorio de la invitación y actualizar el sitio existente en Cloudflare Pages.
+3. La URL pública genérica continúa siendo https://xv-de-janelly.pages.dev/
+4. Cada acceso personalizado usa ?invitacion=ID_UNICO (copiarlo desde el panel). No utilizar nombres en la URL.
+5. Sin token no se registra una confirmación: el botón pide usar el enlace personalizado. Una URL inválida no abre una invitación personalizada.
+6. El acceso ?demo=familia es una demostración ficticia sin escrituras en la base de datos.
 
-9. La canción adjuntada se reproduce al tocar el sobre, con botón de pausa/reproducción. Si el navegador restringe el audio, el invitado puede activarlo con ese botón.
+La versión conserva las imágenes, miniatura de WhatsApp, fuentes, canción y animación aprobadas. Solo cambia la personalización y la confirmación.
+No incluye la lista privada de invitados ni claves secretas.
+
+Confirmación por WhatsApp: tras guardar la respuesta real en Supabase se abre un mensaje preparado al +52 613 111 6179. La persona debe pulsar Enviar en WhatsApp; no se usa una API de envío automático. La demostración no abre WhatsApp.
